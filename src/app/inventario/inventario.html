@@ -1,0 +1,23 @@
+<div class="contenedor">
+    
+
+    @for (producto of productos() ; track producto.id){
+
+        <div class="producto">
+            <img [src]="producto.image"
+            [alt]="producto.nombre">
+
+            <h3>{{ producto.title }}</h3>
+
+            <p class="precio">${{ producto.price }}</p>
+            
+            <p class="categoria">
+                {{ producto.category }}
+            </p>
+
+            
+        </div>
+
+    }
+
+</div>
